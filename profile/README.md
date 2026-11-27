@@ -1,73 +1,89 @@
 ## Welcome to sstr-dev
 
-`sstr-dev` is where I keep the code, configuration, and experiments behind my homelab and self-hosted platform.
+The code, configuration, and experiments behind my homelab and self-hosted
+platform: infrastructure as code, GitOps, containers, automation, and the
+tooling to run and evolve a real setup over time.
 
-You’ll find infrastructure as code, GitOps, containers, automation, and the operational tooling needed to run and evolve a real setup over time.
+Built for my own use first, written so others can learn from it, reuse it, or
+adapt it.
 
-Most projects are built for my own use first, but in a way that others can still learn from, reuse, or adapt.
+> **Where things live:** some repositories are developed here on GitHub
+> (e.g. `infrastructure`, `containers`), others on my Forgejo at
+> [code.sstr.dev/sstr-dev](https://code.sstr.dev/sstr-dev). Forgejo projects
+> marked _mirror_ have a read-only copy here, updated on every push.
 
 ---
 
-## What’s in Here?
+## Featured: Modular App
 
-| Project | Description |
-|---|---|
-| [`infrastructure`](https://github.com/sstr-dev/infrastructure) | My main homelab and platform infrastructure repo with Talos, Flux, OpenTofu/Terraform, and supporting automation |
-| [`containers`](https://github.com/sstr-dev/containers) | Container images and app builds used across my setup |
-| [`renovate-config`](https://github.com/sstr-dev/renovate-config) | Shared Renovate presets for the tooling and repositories I use |
-| [`3d-printer-toolkit`](https://github.com/sstr-dev/3d-printer-toolkit) | 3D printer toolkit for my printers |
-| `home-assistant-config` | Home Assistant automations, scripts, dashboards, and smart home experiments |
-| `3d-printer-config` | Klipper, Mainsail, tuning, firmware settings, and 3D printer configuration |
-| _More soon_ | Smaller tools, helper scripts, workflow experiments, and infrastructure side projects |
- 
+**[Modular App](https://code.sstr.dev/sstr-dev/modular-app)** — a modular,
+self-hosted platform for home labs and personal infrastructure
+([GitHub mirror](https://github.com/sstr-dev/modular-app)):
+
+- **3D print farm:** live monitoring, print control, files, cameras, filament
+  inventory with Spoolman/FilaMan, NFC tags, production queues, and per-print
+  costs with Home Assistant energy measurement.
+- **Assets and CMDB:** devices, licenses, consumables, contracts, services and
+  their dependencies as a graph; linked to NetBox, Wazuh (software and
+  vulnerabilities), and Paperless-ngx.
+- **Devices:** ESP32 spool stations with NFC and over-the-air firmware updates
+  built by CI.
+- **Platform:** plugins, event rules, webhooks, jobs, notifications, OIDC, API
+  keys, and audit logs. FastAPI and React, MIT licensed.
+
 ---
 
-## What You Can Expect
+## Projects
 
-Most repos here revolve around a few recurring themes:
+| Project | Where | Description |
+|---|---|---|
+| [`modular-app`](https://code.sstr.dev/sstr-dev/modular-app) | Forgejo · [mirror](https://github.com/sstr-dev/modular-app) | Self-hosted platform: print farm, assets and CMDB, devices, automation |
+| [`infrastructure`](https://github.com/sstr-dev/infrastructure) | GitHub | Homelab and platform infrastructure: Talos, Flux, OpenTofu/Terraform, Ansible |
+| [`containers`](https://github.com/sstr-dev/containers) | GitHub | Container images and app builds used across my setup |
+| [`renovate-config`](https://github.com/sstr-dev/renovate-config) | GitHub | Shared Renovate presets for my repositories and tooling |
+| [`3d-printer-toolkit`](https://code.sstr.dev/sstr-dev/3d-printer-toolkit) | Forgejo · [mirror](https://github.com/sstr-dev/3d-printer-toolkit) | Shell toolkit for 3D printer maintenance, configuration, macros, and Git backups |
+| [`stack-backup`](https://code.sstr.dev/sstr-dev/stack-backup) | Forgejo | Backup workflows for homelab services and container stacks |
+| [`CRD-catalog`](https://code.sstr.dev/sstr-dev/CRD-catalog) | Forgejo | Archive of Kubernetes CRDs extracted from my cluster |
+| [`esphome`](https://code.sstr.dev/sstr-dev/esphome) | Forgejo | ESPHome configurations for my devices |
 
-- self-hosting
+---
+
+## Themes
+
+- self-hosting and homelab operations
 - GitOps and infrastructure as code
 - containers and automation
-- homelab operations
+- 3D printing and smart home
 - practical setups over polished marketing
 
-I like systems that are understandable, rebuildable, and easy to change without starting from scratch.
+I like systems that are understandable, rebuildable, and easy to change without
+starting from scratch.
 
 ---
 
-## Reuse / Contributing
+## Reuse and feedback
 
-This org is mainly personal, but public repos are here to be useful.
+The org is mainly personal, but the public repositories are here to be useful:
+borrow configs and ideas and fork things for your own homelab. Questions,
+ideas, and reports of what is unclear or broken are welcome in
+[Discussions](https://github.com/sstr-dev/community/discussions).
 
-Feel free to:
-
-- borrow configs and ideas
-- fork things for your own homelab
-- open issues if something is unclear or broken
-- send PRs to public repos if you want to improve something
-
-If something here helps you avoid a few hours of trial and error, that is already a win.
+If something here saves you a few hours of trial and error, that is already a
+win.
 
 ---
 
-## Resources
+## Links
 
-- [All repositories](https://github.com/sstr-dev?tab=repositories)
-- [Container packages](https://github.com/sstr-dev?tab=packages&repo_name=containers)
-- [FluxCD](https://fluxcd.io/)
-- [OpenTofu](https://opentofu.org/)
-- [Ansible](https://www.ansible.com/)
-- [Home Assistant](https://www.home-assistant.io/)
-- [Klipper](https://www.klipper3d.org/)
-- [Renovate](https://docs.renovatebot.com/)
-
----
-
-## License
+- Repositories [on GitHub](https://github.com/sstr-dev?tab=repositories) ·
+  [on Forgejo](https://code.sstr.dev/sstr-dev)
+- Packages: [container images on GitHub](https://github.com/sstr-dev?tab=packages&repo_name=containers) ·
+  [Forgejo packages](https://code.sstr.dev/sstr-dev/-/packages) (Modular App
+  images, station firmware)
+- [sstr.dev](https://sstr.dev)
+- Tools I build on: [FluxCD](https://fluxcd.io/) ·
+  [OpenTofu](https://opentofu.org/) · [Ansible](https://www.ansible.com/) ·
+  [Home Assistant](https://www.home-assistant.io/) ·
+  [Klipper](https://www.klipper3d.org/) · [Renovate](https://docs.renovatebot.com/)
 
 Unless noted otherwise, projects here are MIT licensed.
-
----
-
-Use what helps, adapt what fits, and make it your own.
