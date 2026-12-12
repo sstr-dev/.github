@@ -79,10 +79,9 @@ win.
 
 - Repositories [on GitHub](https://github.com/sstr-dev?tab=repositories) ·
   [on Forgejo](https://code.sstr.dev/sstr-dev)
-  
 - Packages: [container images on GitHub](https://github.com/sstr-dev?tab=packages&repo_name=containers) ·
   [Forgejo packages](https://code.sstr.dev/sstr-dev/-/packages) (Modular App
-  images, station firmware)
+  images, station firmware) ·
   [plugin releases on GitHub](https://github.com/sstr-dev/modular-app-plugins/releases)
 - [sstr.dev](https://sstr.dev)
 - Tools I build on: [FluxCD](https://fluxcd.io/) ·
