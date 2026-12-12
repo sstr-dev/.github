@@ -28,9 +28,10 @@ self-hosted platform for home labs and personal infrastructure
   vulnerabilities), and Paperless-ngx.
 - **Devices:** ESP32 spool stations with NFC and over-the-air firmware updates
   built by CI.
-- **Platform:** plugins, event rules, webhooks, jobs, notifications, OIDC, API
-  keys, and audit logs. FastAPI and React, MIT licensed.
-
+- **Platform:** plugins (installable from a
+  [catalog](https://github.com/sstr-dev/modular-app-plugins)), event rules,
+  webhooks, jobs, notifications, OIDC, API keys, and audit logs. FastAPI and
+  React, MIT licensed.
 ---
 
 ## Projects
@@ -38,6 +39,7 @@ self-hosted platform for home labs and personal infrastructure
 | Project | Where | Description |
 |---|---|---|
 | [`modular-app`](https://code.sstr.dev/sstr-dev/modular-app) | Forgejo · [mirror](https://github.com/sstr-dev/modular-app) | Self-hosted platform: print farm, assets and CMDB, devices, automation |
+| [`modular-app-plugins`](https://code.sstr.dev/sstr-dev/modular-app-plugins) | Forgejo · [mirror](https://github.com/sstr-dev/modular-app-plugins) | Plugins and the plugin catalog for Modular App |
 | [`infrastructure`](https://github.com/sstr-dev/infrastructure) | GitHub | Homelab and platform infrastructure: Talos, Flux, OpenTofu/Terraform, Ansible |
 | [`containers`](https://github.com/sstr-dev/containers) | GitHub | Container images and app builds used across my setup |
 | [`renovate-config`](https://github.com/sstr-dev/renovate-config) | GitHub | Shared Renovate presets for my repositories and tooling |
@@ -77,9 +79,11 @@ win.
 
 - Repositories [on GitHub](https://github.com/sstr-dev?tab=repositories) ·
   [on Forgejo](https://code.sstr.dev/sstr-dev)
+  
 - Packages: [container images on GitHub](https://github.com/sstr-dev?tab=packages&repo_name=containers) ·
   [Forgejo packages](https://code.sstr.dev/sstr-dev/-/packages) (Modular App
   images, station firmware)
+  [plugin releases on GitHub](https://github.com/sstr-dev/modular-app-plugins/releases)
 - [sstr.dev](https://sstr.dev)
 - Tools I build on: [FluxCD](https://fluxcd.io/) ·
   [OpenTofu](https://opentofu.org/) · [Ansible](https://www.ansible.com/) ·
